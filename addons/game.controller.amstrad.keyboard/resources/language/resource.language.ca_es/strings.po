@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.controller.amstrad.keyboard\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2014-05-30 17:00+8\n"
-"PO-Revision-Date: 2026-12-13 05:18+0000\n"
+"PO-Revision-Date: 2026-12-14 05:18+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-controller-amstrad-keyboard/ca_es/>\n"
 "Language: ca_es\n"
@@ -19,11 +19,11 @@ msgstr ""
 
 msgctxt "Addon Summary"
 msgid "Amstrad Keyboard"
-msgstr ""
+msgstr "Teclat d'Amstrad"
 
 msgctxt "Addon Description"
 msgid "The Amstrad CPC (short for Colour Personal Computer) is a series of 8-bit home computers produced by Amstrad between 1984 and 1990."
-msgstr ""
+msgstr "L'Amstrad CPC (abreviatura de Colour Personal Computer) és una sèrie d'ordinadors domèstics de 8 bits produïts per Amstrad entre el 1984 i el 1990."
 
 msgctxt "Addon Disclaimer"
 msgid "Image credit: Wikipedia (wikipedia.org)"
@@ -31,7 +31,7 @@ msgstr "Crèdit de la imatge: Wikipedia (wikipedia.org)"
 
 msgctxt "#30000"
 msgid "Amstrad CPC"
-msgstr ""
+msgstr "Amstrad CPC"
 
 msgctxt "#30001"
 msgid "1"
@@ -83,87 +83,87 @@ msgstr "B"
 
 msgctxt "#30013"
 msgid "C"
-msgstr ""
+msgstr "C"
 
 msgctxt "#30014"
 msgid "D"
-msgstr ""
+msgstr "D"
 
 msgctxt "#30015"
 msgid "E"
-msgstr ""
+msgstr "E"
 
 msgctxt "#30016"
 msgid "F"
-msgstr ""
+msgstr "F"
 
 msgctxt "#30017"
 msgid "G"
-msgstr ""
+msgstr "G"
 
 msgctxt "#30018"
 msgid "H"
-msgstr ""
+msgstr "H"
 
 msgctxt "#30019"
 msgid "I"
-msgstr ""
+msgstr "I"
 
 msgctxt "#30020"
 msgid "J"
-msgstr ""
+msgstr "J"
 
 msgctxt "#30021"
 msgid "K"
-msgstr ""
+msgstr "K"
 
 msgctxt "#30022"
 msgid "L"
-msgstr ""
+msgstr "L"
 
 msgctxt "#30023"
 msgid "M"
-msgstr ""
+msgstr "M"
 
 msgctxt "#30024"
 msgid "N"
-msgstr ""
+msgstr "N"
 
 msgctxt "#30025"
 msgid "O"
-msgstr ""
+msgstr "O"
 
 msgctxt "#30026"
 msgid "P"
-msgstr ""
+msgstr "P"
 
 msgctxt "#30027"
 msgid "Q"
-msgstr ""
+msgstr "Q"
 
 msgctxt "#30028"
 msgid "R"
-msgstr ""
+msgstr "R"
 
 msgctxt "#30029"
 msgid "S"
-msgstr ""
+msgstr "S"
 
 msgctxt "#30030"
 msgid "T"
-msgstr ""
+msgstr "T"
 
 msgctxt "#30031"
 msgid "U"
-msgstr ""
+msgstr "U"
 
 msgctxt "#30032"
 msgid "V"
-msgstr ""
+msgstr "V"
 
 msgctxt "#30033"
 msgid "W"
-msgstr ""
+msgstr "W"
 
 msgctxt "#30034"
 msgid "X"
@@ -175,55 +175,55 @@ msgstr "Y"
 
 msgctxt "#30036"
 msgid "Z"
-msgstr ""
+msgstr "Z"
 
 msgctxt "#30037"
 msgid "Space"
-msgstr ""
+msgstr "Espai"
 
 msgctxt "#30038"
 msgid ","
-msgstr ""
+msgstr ","
 
 msgctxt "#30039"
 msgid "."
-msgstr ""
+msgstr "."
 
 msgctxt "#30040"
 msgid ";"
-msgstr ""
+msgstr ";"
 
 msgctxt "#30041"
 msgid "-"
-msgstr ""
+msgstr "-"
 
 msgctxt "#30042"
 msgid "↑"
-msgstr ""
+msgstr "↑"
 
 msgctxt "#30043"
 msgid "@"
-msgstr ""
+msgstr "@"
 
 msgctxt "#30044"
 msgid "["
-msgstr ""
+msgstr "["
 
 msgctxt "#30045"
 msgid "Tab"
-msgstr ""
+msgstr "Tab"
 
 msgctxt "#30046"
 msgid "Return"
-msgstr ""
+msgstr "Retorn"
 
 msgctxt "#30047"
 msgid "Clear"
-msgstr ""
+msgstr "Clear"
 
 msgctxt "#30048"
 msgid "Escape"
-msgstr ""
+msgstr "Esc"
 
 msgctxt "#30049"
 msgid "Up"
@@ -243,109 +243,109 @@ msgstr "Esquerra"
 
 msgctxt "#30053"
 msgid "Num 0"
-msgstr ""
+msgstr "Núm. 0"
 
 msgctxt "#30054"
 msgid "Num 1"
-msgstr ""
+msgstr "Núm. 1"
 
 msgctxt "#30055"
 msgid "Num 2"
-msgstr ""
+msgstr "Núm. 2"
 
 msgctxt "#30056"
 msgid "Num 3"
-msgstr ""
+msgstr "Núm. 3"
 
 msgctxt "#30057"
 msgid "Num 4"
-msgstr ""
+msgstr "Núm. 4"
 
 msgctxt "#30058"
 msgid "Num 5"
-msgstr ""
+msgstr "Núm. 5"
 
 msgctxt "#30059"
 msgid "Num 6"
-msgstr ""
+msgstr "Núm. 6"
 
 msgctxt "#30060"
 msgid "Num 7"
-msgstr ""
+msgstr "Núm. 7"
 
 msgctxt "#30061"
 msgid "Num 8"
-msgstr ""
+msgstr "Núm. 8"
 
 msgctxt "#30062"
 msgid "Num 9"
-msgstr ""
+msgstr "Núm. 9"
 
 msgctxt "#30063"
 msgid "Num ."
-msgstr ""
+msgstr "Núm. ."
 
 msgctxt "#30064"
 msgid "Shift"
-msgstr ""
+msgstr "Maj."
 
 msgctxt "#30065"
 msgid "Ctrl"
-msgstr ""
+msgstr "Ctrl"
 
 msgctxt "#30066"
 msgid "Caps Lock"
-msgstr ""
+msgstr "Bloq. Maj."
 
 msgctxt "#30067"
 msgid "Num Intro"
-msgstr ""
+msgstr "Núm. Retorn"
 
 msgctxt "#30068"
 msgid "Delete"
-msgstr ""
+msgstr "Supr"
 
 msgctxt "#30069"
 msgid "Stop tape"
-msgstr ""
+msgstr "Atura la cinta"
 
 msgctxt "#30070"
 msgid "Rewind tape"
-msgstr ""
+msgstr "Rebobina la cinta"
 
 # empty string with id 30071
 msgctxt "#30072"
 msgid "Switch cursor"
-msgstr ""
+msgstr "Canvia el cursor"
 
 msgctxt "#30073"
 msgid "Play tape"
-msgstr ""
+msgstr "Reprodueix la cinta"
 
 msgctxt "#30074"
 msgid "Copy"
-msgstr ""
+msgstr "Copy"
 
 msgctxt "#30075"
 msgid "Virtual keyboard"
-msgstr ""
+msgstr "Teclat virtual"
 
 msgctxt "#30076"
 msgid "Main GUI"
-msgstr ""
+msgstr "Interfície gràfica principal"
 
 msgctxt "#30077"
 msgid ":"
-msgstr ""
+msgstr ":"
 
 msgctxt "#30078"
 msgid "/"
-msgstr ""
+msgstr "/"
 
 msgctxt "#30079"
 msgid "\\"
-msgstr ""
+msgstr "\\"
 
 msgctxt "#30080"
 msgid "]"
-msgstr ""
+msgstr "]"
