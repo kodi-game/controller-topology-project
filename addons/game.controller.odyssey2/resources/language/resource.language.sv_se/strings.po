@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.controller.odyssey2\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2014-05-30 17:00+8\n"
-"PO-Revision-Date: 2026-12-26 09:48+0000\n"
+"PO-Revision-Date: 2026-12-26 12:45+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-controller-odyssey2/sv_se/>\n"
 "Language: sv_se\n"
@@ -27,7 +27,7 @@ msgstr "Odyssey², även känd som Videopac G7000, lanserades av Magnavox (numer
 
 msgctxt "Addon Disclaimer"
 msgid "Image credit: OpenEmu (openemu.org)"
-msgstr "Bildreferens: OpenEmu (openemu.org)"
+msgstr "Bildkälla: OpenEmu (openemu.org)"
 
 msgctxt "#30000"
 msgid "Odyssey²"
